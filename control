@@ -1,0 +1,9 @@
+Package: com.custom.ios27callui
+Name: iOS27 Call UI
+Version: 0.1.0
+Architecture: iphoneos-arm64
+Description: iOS 27 style glass call buttons for the in-call screen (rootless, iOS 16)
+Maintainer: me
+Author: me
+Section: Tweaks
+Depends: mobilesubstrate
